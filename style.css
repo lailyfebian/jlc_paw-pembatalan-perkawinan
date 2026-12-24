@@ -2250,7 +2250,7 @@ footer .list-produk i {
     margin: 0 0 20px !important;
     color: #555 !important;
     font-family: 'Poppins', sans-serif !important;
-    font-size: 14px !important;
+    font-size: 15px !important;
     font-weight: 400 !important;
     line-height: 1.7 !important;
 }
@@ -2384,7 +2384,7 @@ footer .list-produk i {
     margin: 0 !important;
     color: #34483a !important;
     font-family: 'Poppins', sans-serif !important;
-    font-size: 14px !important;
+    font-size: 15px !important;
     font-weight: 400 !important;
     line-height: 1.7 !important;
 }
@@ -2493,7 +2493,7 @@ footer .list-produk i {
     }
 
     .learning-section .learning-section-card-body > p {
-        font-size: 13px !important;
+        font-size: 14px !important;
         line-height: 1.7 !important;
     }
 
@@ -2503,7 +2503,7 @@ footer .list-produk i {
     }
 
     .learning-section .learning-section-card-body ul li {
-        font-size: 13px !important;
+        font-size: 14px !important;
         line-height: 1.7 !important;
     }
 
@@ -2534,7 +2534,7 @@ footer .list-produk i {
     }
 
     .learning-section .learning-section-footer p {
-        font-size: 13px !important;
+        font-size: 14px !important;
         line-height: 1.7 !important;
     }
 }
